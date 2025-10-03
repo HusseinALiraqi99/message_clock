@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:message_clock/screen/AddReminderPage%20.dart';
 import 'package:message_clock/screen/ReminderListPage.dart';
 import 'package:message_clock/server/NotificationService%20.dart';
 
@@ -16,13 +15,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'تطبيق التذكير',
-      theme: ThemeData(primarySwatch: Colors.blue),
-      initialRoute: '/',
-      routes: {
-        '/': (context) => const AddReminderPage(),
-        '/list': (context) => const ReminderListPage(),
-      },
+      title: 'Message Clock',
+      debugShowCheckedModeBanner: false,
+      home: const ReminderListPage(),
     );
   }
 }

@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "com.example.message_clock"
-    compileSdk = 34  // غير من 33 إلى 34
+    compileSdk = 36  
 
     defaultConfig {
         applicationId = "com.example.message_clock"
         minSdk = flutter.minSdkVersion
-        targetSdk = 34  // غير من 33 إلى 34
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
     }
